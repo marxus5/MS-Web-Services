@@ -459,6 +459,12 @@
     }
     #services .compare-table { min-width: 680px; }
     .marketing-plan-cards { align-items: stretch; margin-top: 44px; }
+    @media (min-width: 680px) and (max-width: 1099px) {
+      .marketing-plan-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1100px) {
+      .marketing-plan-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
     .marketing-plan-card { display: flex; flex-direction: column; padding: 28px; }
     .marketing-plan-featured { border-color: var(--blue); box-shadow: 0 8px 28px rgba(65,105,225,0.12); }
     .marketing-plan-card h3 { font-size: 1.2rem; }
